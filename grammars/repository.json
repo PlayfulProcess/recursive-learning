@@ -41,25 +41,21 @@
       "slug": "vibe-coding-101-tools-and-process"
     },
     {
-      "slug": "ideas-of-alignment"
+      "slug": "contact-2027"
     },
     {
-      "slug": "institutions-of-alignment"
+      "id": "c5a850a5-60d4-433c-839e-88586a0d9028",
+      "name": "Vibe Playlist 101: Bring Your Music In"
     },
     {
-      "slug": "recursive-map"
-    },
-    {
-      "slug": "sources-of-alignment"
-    },
-    {
-      "slug": "words-deck"
+      "id": "61f977a9-9b94-4059-95c1-44138a1d7bb4",
+      "name": "Make Your Own Movie Companion — Course"
     }
   ],
   "repositories": [
     {
       "slug": "courses",
-      "name": "Courses — how the tools are made and used",
+      "name": "Courses",
       "members": [
         {
           "id": "4fd7470c-9068-4229-8185-a532ab968fa9",
@@ -83,20 +79,8 @@
       ]
     },
     {
-      "slug": "studies",
-      "name": "Studies — longer readings",
-      "members": [
-        {
-          "slug": "recursive-studies"
-        },
-        {
-          "slug": "the-freedom-paradox"
-        }
-      ]
-    },
-    {
       "slug": "grammars",
-      "name": "Grammars — films, games and the examples the courses build",
+      "name": "Work in progress — films, games and drafts",
       "members": [
         {
           "slug": "hot-potato-the-chosen-alien-invasion"
@@ -111,19 +95,19 @@
           "slug": "vibe-coding-101-tools-and-process"
         },
         {
-          "slug": "words-deck"
+          "slug": "contact-2027"
+        }
+      ]
+    },
+    {
+      "slug": "studies",
+      "name": "Studies — longer readings",
+      "members": [
+        {
+          "slug": "recursive-studies"
         },
         {
-          "slug": "ideas-of-alignment"
-        },
-        {
-          "slug": "sources-of-alignment"
-        },
-        {
-          "slug": "institutions-of-alignment"
-        },
-        {
-          "slug": "recursive-map"
+          "slug": "the-freedom-paradox"
         }
       ]
     }
