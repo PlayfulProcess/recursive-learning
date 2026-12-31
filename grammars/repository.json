@@ -50,6 +50,10 @@
     {
       "id": "61f977a9-9b94-4059-95c1-44138a1d7bb4",
       "name": "Make Your Own Movie Companion — Course"
+    },
+    {
+      "id": "2ec0842a-72fe-40b5-9aef-023ee7e3de8e",
+      "name": "Two Bits: The Cultural Significance of Free Software"
     }
   ],
   "repositories": [
@@ -62,7 +66,15 @@
           "name": "Learn Recursive.eco"
         },
         {
+          "id": "c5a850a5-60d4-433c-839e-88586a0d9028",
+          "name": "Vibe Playlist 101: Bring Your Music In"
+        },
+        {
           "slug": "create-grammars-with-ai"
+        },
+        {
+          "id": "61f977a9-9b94-4059-95c1-44138a1d7bb4",
+          "name": "Make Your Own Movie Companion — Course"
         },
         {
           "slug": "vibe-coding-with-claude-journaling-tools"
@@ -75,6 +87,22 @@
         },
         {
           "slug": "recursive-courses"
+        }
+      ]
+    },
+    {
+      "slug": "studies",
+      "name": "Studies — longer readings",
+      "members": [
+        {
+          "id": "2ec0842a-72fe-40b5-9aef-023ee7e3de8e",
+          "name": "Two Bits: The Cultural Significance of Free Software"
+        },
+        {
+          "slug": "recursive-studies"
+        },
+        {
+          "slug": "the-freedom-paradox"
         }
       ]
     },
@@ -100,16 +128,9 @@
       ]
     },
     {
-      "slug": "studies",
-      "name": "Studies — longer readings",
-      "members": [
-        {
-          "slug": "recursive-studies"
-        },
-        {
-          "slug": "the-freedom-paradox"
-        }
-      ]
+      "slug": "about-and-open-source",
+      "name": "About us, and our open-source repositories",
+      "members": []
     }
   ]
 }
